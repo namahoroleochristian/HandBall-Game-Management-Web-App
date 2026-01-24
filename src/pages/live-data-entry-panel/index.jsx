@@ -174,7 +174,7 @@ const LiveDataEntryPanel = () => {
   return (
     <div className="min-h-screen bg-background">
       <Header />
-      <div className="fixed top-16 right-6 z-[1005] hidden lg:flex items-center gap-4">
+      <div className="fixed top-16 right-6 z-100 hidden lg:flex items-center gap-4">
         <TournamentContextHeader
           tournamentName="African Handball Championship 2026"
           tournamentStage="Group Stage - Round 3" />
@@ -187,7 +187,7 @@ const LiveDataEntryPanel = () => {
       </div>
       <LiveMatchStatusBar liveMatches={liveMatches} />
       <main className="pt-32 lg:pt-28 pb-24 px-4 md:px-6 lg:px-8">
-        <div className="max-w-[1920px] mx-auto space-y-4 md:space-y-6">
+        <div className="max-w[1920px] mx-auto space-y-4 md:space-y-6">
           <MatchHeader
             matchData={matchData}
             currentPeriod={currentPeriod}

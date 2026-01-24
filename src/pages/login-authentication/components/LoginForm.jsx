@@ -88,7 +88,7 @@ const LoginForm = () => {
   };
 
   return (
-    <form onSubmit={handleSubmit} className="w-full space-y-5">
+    <form onSubmit={handleSubmit} className="w-full space-y-8 p-2">
       <Input
         label="Email Address"
         type="email"
@@ -123,7 +123,7 @@ const LoginForm = () => {
       </div>
       {errors?.submit && (
         <div className="flex items-start gap-2 p-3 bg-destructive/10 border border-destructive/20 rounded-md">
-          <Icon name="AlertCircle" size={18} className="text-destructive flex-shrink-0 mt-0.5" />
+          <Icon name="AlertCircle" size={18} className="text-destructive flex shrink-0 mt-0.5" />
           <p className="text-sm text-destructive">{errors?.submit}</p>
         </div>
       )}
